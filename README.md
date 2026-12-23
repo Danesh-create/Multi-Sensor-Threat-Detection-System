@@ -53,15 +53,6 @@ These are configured software thresholds from the project material. Calibrate se
 - `OS_ED_Project.pptx` – project presentation.
 - `video.mp4` – project demonstration video.
 
-## Team
-
-| Roll No. | Name | USN |
-|---:|---|---|
-| 401 | Govardhan | 01FE23BEC160 |
-| 402 | Danesh Koti | 01FE23BEC162 |
-| 403 | Hanamant Managuli | 01FE23BEC163 |
-| 446 | Abhilash Kagawad | 01FE23BEC210 |
-
 ## Setup
 
 1. Review the report and presentation.
